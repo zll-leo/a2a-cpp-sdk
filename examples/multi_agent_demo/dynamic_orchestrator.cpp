@@ -46,7 +46,7 @@ public:
     }
 };
 
-const std::string API_KEY = "own—key";
+const std::string API_KEY = "sk-932cf9ed799e440d8e24556cc2b3a957";
 
 class DynamicOrchestrator {
 public:

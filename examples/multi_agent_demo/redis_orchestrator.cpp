@@ -243,7 +243,7 @@ int main(int argc, char* argv[]) {
     std::signal(SIGTERM, signal_handler);
     
     try {
-        std::string api_key = "own—key";
+        std::string api_key = "sk-932cf9ed799e440d8e24556cc2b3a957";
         std::string redis_host = "127.0.0.1";
         int redis_port = 6379;
         int port = 5000;

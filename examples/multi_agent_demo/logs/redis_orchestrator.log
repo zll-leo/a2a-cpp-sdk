@@ -4,5 +4,43 @@
 [Orchestrator] 初始化完成（使用 Redis TaskStore）
 [Orchestrator] 启动在端口 5000
 HTTP Server listening on port 5000
+[Orchestrator] 收到用户查询: 1+1
+[RedisTaskStore] 保存任务: ctx-redis-test-1768116404
+[Orchestrator] 创建新 Task: ctx-redis-test-1768116404
+[RedisTaskStore] 添加历史消息到: ctx-redis-test-1768116404 (角色: User)
+[Orchestrator] 保存消息到 Redis TaskStore
+[Orchestrator] 识别意图: math
+[Orchestrator] 调用 Math Agent (history_length=10)
+[RedisTaskStore] 添加历史消息到: ctx-redis-test-1768116404 (角色: Agent)
+[Orchestrator] 保存消息到 Redis TaskStore
+[Orchestrator] 收到用户查询: 上面答案+1
+[RedisTaskStore] 添加历史消息到: ctx-redis-test-1768116404 (角色: User)
+[Orchestrator] 保存消息到 Redis TaskStore
+[Orchestrator] 识别意图: math
+[Orchestrator] 调用 Math Agent (history_length=10)
+[RedisTaskStore] 添加历史消息到: ctx-redis-test-1768116404 (角色: Agent)
+[Orchestrator] 保存消息到 Redis TaskStore
+[Orchestrator] 收到用户查询: 再+1
+[RedisTaskStore] 添加历史消息到: ctx-redis-test-1768116404 (角色: User)
+[Orchestrator] 保存消息到 Redis TaskStore
+[Orchestrator] 识别意图: math
+[Orchestrator] 调用 Math Agent (history_length=10)
+[RedisTaskStore] 添加历史消息到: ctx-redis-test-1768116404 (角色: Agent)
+[Orchestrator] 保存消息到 Redis TaskStore
+[Orchestrator] 收到用户查询: 计算1+3等于多少
+[RedisTaskStore] 保存任务: session-1768116558
+[Orchestrator] 创建新 Task: session-1768116558
+[RedisTaskStore] 添加历史消息到: session-1768116558 (角色: User)
+[Orchestrator] 保存消息到 Redis TaskStore
+[Orchestrator] 识别意图: math
+[Orchestrator] 调用 Math Agent (history_length=10)
+[RedisTaskStore] 添加历史消息到: session-1768116558 (角色: Agent)
+[Orchestrator] 保存消息到 Redis TaskStore
+[Orchestrator] 收到用户查询: 你是谁？
+[RedisTaskStore] 添加历史消息到: session-1768116558 (角色: User)
+[Orchestrator] 保存消息到 Redis TaskStore
+[Orchestrator] 识别意图: general
+[RedisTaskStore] 添加历史消息到: session-1768116558 (角色: Agent)
+[Orchestrator] 保存消息到 Redis TaskStore
 
 [Orchestrator] 收到信号 15，正在关闭...
